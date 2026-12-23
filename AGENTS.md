@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+
+- Signed-in pages live in `src/routes/_authenticated/`; its `route.tsx` holds the guard and the shared sidebar frame. Why: one gate and one layout for every tool.
+- AI prompts live only in `src/lib/ai/prompts.server.ts` and gateway calls only in `src/lib/ai/gateway.server.ts`; pages call `src/lib/ai.functions.ts`. Why: prompts and model access stay in one place.
+- Input/output shapes shared by browser and server live in `src/lib/ai/schemas.ts`. Why: one contract per feature.
+- AI server functions return `{ ok, data | error }` with a user-safe message, and pages use `useAiAction` plus `OutputPanel`. Why: identical loading and error handling across tools.
+- New tools are added to `src/lib/features.ts`, which feeds the sidebar, dashboard and landing page.
