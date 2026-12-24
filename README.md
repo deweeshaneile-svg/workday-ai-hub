@@ -132,8 +132,8 @@ These are the technologies found in the project's source files and `package.json
 
 ```sh
 # 1. Clone the repository
-git clone <your-repository-url>
-cd <repository-name>
+git clone https://github.com/deweeshaneile-svg/workday-ai-hub.git
+cd workday-ai-hub
 
 # 2. Install dependencies
 bun install
@@ -252,7 +252,7 @@ src/
 
 ## 9. GitHub repository
 
-- **Repository:** `https://github.com/<your-username>/<repository-name>` _(replace with the actual repository address)_
+- **Repository:** <https://github.com/deweeshaneile-svg/workday-ai-hub>
 - **Project name:** Workday AI Hub (AI Workplace Productivity Assistant)
 - **Main branch:** `main`
 - **Lovable project:** <https://lovable.dev/projects/12e73bf6-cfc8-480e-b9f6-2f517e397f6a>
