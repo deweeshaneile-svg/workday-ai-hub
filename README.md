@@ -199,7 +199,7 @@ The simplest way to run and review the project is through the Lovable editor:
 
 Always read and check AI output before using or sharing it.
 
-## 6. Responsible AI and ethical use
+## 6.Responsible AI and ethical use 
 
 > **Disclaimer:** AI-generated content can be inaccurate, incomplete or biased. Always review it before you use or share it, and don't enter confidential or personal information.
 
@@ -221,27 +221,26 @@ These instructions guide the AI model's behaviour but cannot guarantee it. Users
 
 ## 7. Testing status
 
-This section states honestly what has and has not been checked.
+Automated tests ("bun run test")
 
-**Automated tests** (`bun run test`)
+- Task grouping rules: tasks due today, tasks due this week, overdue flags and high-priority ordering ("src/test/tasks.test.ts").
+- The home page route resolves correctly ("src/test/app-routing.test.tsx").
 
-- Task grouping rules: tasks due today, tasks due this week, overdue flags and high-priority ordering (`src/test/tasks.test.ts`).
-- The home page route resolves correctly (`src/test/app-routing.test.tsx`).
+Manually tested in the running application
 
-**Checked manually in the running application**
+## All five AI tools were tested using sample prompts:
 
-- Signing in with a test account.
-- Adding a task and using **Plan my day**.
-- Generating an email.
-- Asking the AI Chatbot a question.
-- Desktop and phone-sized layouts for the above.
+- Smart Email Generator – generated a professional email.
+- Meeting Notes Summarizer – summarised meeting notes and identified action items.
+- AI Task Planner – generated a task plan.
+- AI Research Assistant – provided a structured research summary.
+- AI Chatbot – answered workplace productivity questions.
+- Desktop and phone-sized layouts were checked.
 
-**Not yet verified end to end**
+## Not yet verified
 
-- Meeting Notes Summarizer.
-- AI Research Assistant.
 - Creating a new account and signing out.
-- Running the full application from a local clone outside Lovable.
+- Running the full application from a local GitHub clone outside Lovable.
 
 There are no automated tests for the AI responses themselves.
 
