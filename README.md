@@ -13,8 +13,31 @@
 3. [Technologies and tools](#3-technologies-and-tools)
 4. [Installation and setup](#4-installation-and-setup)
 5. [How to use the application](#5-how-to-use-the-application)
-6. [Responsible AI and ethical use](#6-responsible-ai-and-ethical-use)
-7. [Testing status](#7-testing-status)
+6. [Responsible AI and ethical
+7. 7. Testing status
+
+Automated tests ("bun run test")
+
+- Task grouping rules: tasks due today, tasks due this week, overdue flags and high-priority ordering ("src/test/tasks.test.ts").
+- The home page route resolves correctly ("src/test/app-routing.test.tsx").
+
+Manually tested in the running application
+
+All five AI tools were tested using sample prompts:
+
+- Smart Email Generator – generated a professional email.
+- Meeting Notes Summarizer – summarised meeting notes and identified action items.
+- AI Task Planner – generated a task plan.
+- AI Research Assistant – provided a structured research summary.
+- AI Chatbot – answered workplace productivity questions.
+- Desktop and phone-sized layouts were checked.
+
+Not yet verified
+
+- Creating a new account and signing out.
+- Running the full application from a local GitHub clone outside Lovable.
+
+There are no automated tests for the AI responses themselves.
 8. [Project structure](#8-project-structure)
 9. [GitHub repository](#9-github-repository)
 
